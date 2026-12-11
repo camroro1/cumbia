@@ -4,39 +4,183 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Cumbia for Palestine</title>
-  <meta name="description" content="Cumbia for Palestine">
+  <meta name="description" content="Cumbia for Palestine: an evening of cumbia music and dance. All money raised goes to charity.">
+  <script>document.documentElement.classList.add('js');</script>
   <style>
     :root {
       --bg: #ffffff;
       --fg: #14281d;
+      --muted: #55655b;
+      --line: #d5ddd7;
+      --mark: #fff3b8;
     }
     @media (prefers-color-scheme: dark) {
       :root {
         --bg: #0e1a13;
         --fg: #f2f5f0;
+        --muted: #a3b2a8;
+        --line: #2b3d32;
+        --mark: #4a4217;
       }
     }
-    html, body { height: 100%; margin: 0; }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
     body {
-      display: flex;
-      align-items: center;
-      justify-content: center;
+      margin: 0;
       background: var(--bg);
       color: var(--fg);
       font-family: Georgia, "Times New Roman", serif;
+      font-size: 1.125rem;
+      line-height: 1.65;
     }
+    a { color: inherit; text-underline-offset: 0.2em; }
+    a:focus-visible, button:focus-visible { outline: 2px solid currentColor; outline-offset: 4px; }
+
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 1rem;
+      flex-wrap: wrap;
+      max-width: 44rem;
+      margin: 0 auto;
+      padding: 1.5rem 1.5rem 0;
+    }
+    .brand { text-decoration: none; }
+    body[data-view="home"] .brand { visibility: hidden; }
+    nav { display: flex; gap: 1.5rem; }
+    nav a { text-decoration: none; padding-bottom: 0.15em; border-bottom: 1px solid transparent; }
+    nav a:hover { border-bottom-color: var(--muted); }
+    nav a[aria-current="page"] { border-bottom-color: var(--fg); }
+
+    main { max-width: 44rem; margin: 0 auto; padding: 0 1.5rem 5rem; }
+    .js section { display: none; }
+    .js section.active { display: block; }
+
     h1 {
       margin: 0;
-      padding: 0 1.5rem;
-      font-size: clamp(2.25rem, 9vw, 6rem);
+      font-size: clamp(2.5rem, 10vw, 6rem);
       font-weight: normal;
-      line-height: 1.1;
+      line-height: 1.05;
       letter-spacing: 0.01em;
-      text-align: center;
+    }
+    #home .hero { padding: 18vh 0 3rem; }
+    h2 { font-size: 1.75rem; font-weight: normal; margin: 3.5rem 0 0.75rem; line-height: 1.2; }
+    section > h2:first-child { margin-top: 3rem; }
+    h3 { font-size: 1.15rem; font-weight: bold; margin: 2rem 0 0.25rem; }
+    p { margin: 0 0 1rem; max-width: 38rem; }
+    .lede { font-size: 1.35rem; color: var(--muted); max-width: 32rem; margin-top: 1.25rem; }
+
+    dl.details { margin: 2rem 0 0; display: grid; grid-template-columns: 7rem 1fr; gap: 0.5rem 1rem; border-top: 1px solid var(--line); padding-top: 1.25rem; }
+    dl.details dt { color: var(--muted); }
+    dl.details dd { margin: 0; }
+
+    ul.schedule { list-style: none; margin: 1.5rem 0 0; padding: 0; }
+    ul.schedule li { display: grid; grid-template-columns: 7rem 1fr; gap: 1rem; padding: 1rem 0; border-top: 1px solid var(--line); }
+    ul.schedule li:last-child { border-bottom: 1px solid var(--line); }
+    ul.schedule .time { color: var(--muted); }
+    ul.schedule strong { font-weight: bold; }
+    ul.schedule span.what { display: block; color: var(--muted); }
+
+    .todo { background: var(--mark); padding: 0 0.2em; border-radius: 2px; }
+
+    @media (max-width: 30rem) {
+      dl.details, ul.schedule li { grid-template-columns: 1fr; gap: 0.1rem; }
+      dl.details dd { margin-bottom: 0.75rem; }
     }
   </style>
 </head>
-<body>
-  <h1>Cumbia for Palestine</h1>
+<body data-view="home">
+
+  <header>
+    <a class="brand" href="#home">Cumbia for Palestine</a>
+    <nav aria-label="Main">
+      <a href="#program" data-tab="program">Program</a>
+      <a href="#what-is-cumbia" data-tab="what-is-cumbia">What is cumbia?</a>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- HOME -->
+    <section id="home" class="active">
+      <div class="hero">
+        <h1>Cumbia for Palestine</h1>
+        <p class="lede">An evening of live cumbia. All the money raised goes to <span class="todo">[charity name]</span>.</p>
+      </div>
+
+      <dl class="details">
+        <dt>Date</dt><dd><span class="todo">[Date]</span></dd>
+        <dt>Time</dt><dd><span class="todo">[Doors / start time]</span></dd>
+        <dt>Place</dt><dd><span class="todo">[Venue, address]</span></dd>
+        <dt>Tickets</dt><dd><span class="todo">[Price or ticket link]</span></dd>
+      </dl>
+
+      <h2>About the event</h2>
+      <p>Cumbia for Palestine is a night of music and dancing to raise money for people in Palestine. Everything we collect goes to charity.</p>
+      <p><span class="todo">[Add a few sentences: who is organising it, who is playing, and what people can expect.]</span></p>
+
+      <h2>The charity</h2>
+      <p>All money raised goes to <span class="todo">[charity name]</span>.</p>
+      <p><span class="todo">[Add a short description of what the charity does and why you chose it. Link to its website.]</span></p>
+    </section>
+
+    <!-- PROGRAM -->
+    <section id="program">
+      <h2>Program</h2>
+      <p>Here is how the evening will run. <span class="todo">[Replace the example below with your real schedule.]</span></p>
+      <ul class="schedule">
+        <li><span class="time"><span class="todo">[00:00]</span></span><div><strong>Doors open</strong></div></li>
+        <li><span class="time"><span class="todo">[00:00]</span></span><div><strong>Welcome</strong><span class="what">A few words about the evening and the charity</span></div></li>
+        <li><span class="time"><span class="todo">[00:00]</span></span><div><strong>Live music</strong><span class="what"><span class="todo">[Band or DJ name]</span></span></div></li>
+        <li><span class="time"><span class="todo">[00:00]</span></span><div><strong>Cumbia dance lesson</strong><span class="what">Open to everyone, no experience needed</span></div></li>
+        <li><span class="time"><span class="todo">[00:00]</span></span><div><strong>Dancing</strong></div></li>
+        <li><span class="time"><span class="todo">[00:00]</span></span><div><strong>Close</strong></div></li>
+      </ul>
+    </section>
+
+    <!-- WHAT IS CUMBIA -->
+    <section id="what-is-cumbia">
+      <h2>What is cumbia?</h2>
+      <p>Cumbia is a style of music and dance that began on the Caribbean coast of Colombia. Over the last century it has spread across Latin America and beyond, and today it is played and danced almost everywhere Spanish is spoken.</p>
+
+      <h3>Where it comes from</h3>
+      <p>Cumbia grew out of the meeting of three traditions on Colombia’s coast: Indigenous peoples, enslaved Africans and their descendants, and Spanish colonisers. From Indigenous traditions come flutes and the rattle-like sounds of the maracas and gaitas. From African traditions come the drums and the call-and-response rhythms. From Spain come the melodies, the language of the songs and later instruments such as the accordion.</p>
+
+      <h3>The sound</h3>
+      <p>The heartbeat of cumbia is percussion: the tambor alegre and the tambor llamador (the “calling” drum), with the guacharaca scraper and maracas keeping the rhythm moving. Traditional cumbia is carried by gaita flutes or the caña de millo. Later versions added accordion, brass, electric guitar and bass.</p>
+
+      <h3>The dance</h3>
+      <p>Cumbia is danced in a gentle, shuffling step with a swaying rhythm. In the traditional version, dancers move in circles around the musicians, and the women often hold candles or wear wide skirts that swirl as they turn. You don’t need to know any steps to enjoy it.</p>
+
+      <h3>Cumbia today</h3>
+      <p>From Colombia, cumbia travelled to Mexico, Argentina, Peru, Chile and across Latin America, where each country made it its own: Mexican cumbia sonidera, Argentine cumbia villera, Peruvian chicha, and more. It has also found new audiences in Europe and North America, including in modern electronic remixes. It remains music made for people to dance to together, which is why it suits an evening like this.</p>
+    </section>
+
+  </main>
+
+  <script>
+    (function () {
+      var views = ['home', 'program', 'what-is-cumbia'];
+      var tabs = document.querySelectorAll('nav a[data-tab]');
+
+      function show() {
+        var id = location.hash.replace('#', '');
+        if (views.indexOf(id) === -1) id = 'home';
+        views.forEach(function (v) {
+          document.getElementById(v).classList.toggle('active', v === id);
+        });
+        tabs.forEach(function (t) {
+          if (t.dataset.tab === id) t.setAttribute('aria-current', 'page');
+          else t.removeAttribute('aria-current');
+        });
+        document.body.dataset.view = id;
+        window.scrollTo(0, 0);
+      }
+
+      window.addEventListener('hashchange', show);
+      show();
+    })();
+  </script>
 </body>
 </html>
