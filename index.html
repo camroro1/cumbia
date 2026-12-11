@@ -6,17 +6,17 @@
   <title>Cumbia for Palestine</title>
   <meta name="description" content="CUMBIA FOR PALESTINE: On Feburary 13th, help us write our love letter from Latinamerica to Palestine. Dance and donate money to re-build the healthcare system in Gaza.">
   <script>document.documentElement.classList.add('js');</script>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Karla:wght@400;700&family=Shrikhand&display=swap" rel="stylesheet">
   <style>
     :root {
-      --bg: #0b3d2e;       /* deep leaf green */
-      --fg: #eaf4e4;       /* pale mint */
+      --bg: #0b3d2e;       
+      --fg: #eaf4e4;       
       --muted: #a9c7b5;
       --line: #2f6a54;
-      --accent: #ff5468;   /* watermelon */
-      --mark: #ffd45e;     /* placeholder highlight */
+      --accent: #ff5468;   
+      --mark: #ffd45e;     
       --display: "Shrikhand", "Georgia", serif;
       --body: "Karla", system-ui, -apple-system, "Segoe UI", sans-serif;
       color-scheme: dark;
@@ -61,7 +61,7 @@
       margin: 0;
       font-size: clamp(3rem, 15vw, 6.5rem);
       line-height: 1;
-      transform: rotate(-2deg);
+     transform: rotate(-2deg);
       transform-origin: left bottom;
     }
     #home .hero { padding: 14vh 0 3rem; }
@@ -82,7 +82,7 @@
     ul.schedule strong { font-weight: bold; }
     ul.schedule span.what { display: block; color: var(--muted); }
 
-    .shout { font-family: var(--display); font-size: clamp(1.4rem, 6.5vw, 2.6rem); line-height: 1.1; color: var(--accent); margin: 1.25rem 0 0; max-width: none; overflow-wrap: anywhere; }
+    .shout { font-family: var(--display); font-weight: 700; letter-spacing: -0.02em; font-size: clamp(1.4rem, 6.5vw, 2.6rem); line-height: 1.1; color: var(--accent); margin: 1.25rem 0 0; max-width: none; overflow-wrap: anywhere; }
 
     .after { margin-top: 2rem; font-weight: bold; }
 
@@ -90,10 +90,14 @@
     .w2 { color: #ffffff; }
     .w3 { color: #3fd68a; }
 
+    .gallery { display: grid; grid-template-columns: 1fr 1fr; gap: 0.75rem; margin: 2rem 0 0.5rem; }
+    .gallery img { display: block; width: 100%; aspect-ratio: 4 / 3; object-fit: cover; background: var(--line); }
+
     .todo { background: var(--mark); color: #1a1a1a; padding: 0 0.25em; border-radius: 3px; }
 
     @media (max-width: 30rem) {
       dl.details, ul.schedule li { grid-template-columns: 1fr; gap: 0.1rem; }
+      .gallery { grid-template-columns: 1fr; }
       dl.details dd { margin-bottom: 0.75rem; }
     }
     @media (prefers-reduced-motion: reduce) {
@@ -117,7 +121,7 @@
     <section id="home" class="active">
       <div class="hero">
         <h1><span class="w1">Cumbia</span> <span class="w2">for</span><br><span class="w3">Palestine</span></h1>
-        <p class="lede"> Dance, eat, party. Fall in love with Cumbia. All proceeds will go to <a href="https://doctorsagainstgenocide.org/" rel="noopener">Doctors Against Genocide</a>.</p>
+        <p class="lede"> Eat, dance, eat some more. Fall in love with Cumbia. All proceeds will go to <a href="https://doctorsagainstgenocide.org/" rel="noopener">Doctors Against Genocide</a>.</p>
       </div>
 
       <dl class="details">
@@ -161,15 +165,22 @@
     <!-- WHAT IS CUMBIA -->
     <section id="what-is-cumbia">
       <h2>CUMBIA CUMBIA CUMBIA</h2>
-      <p>Cumbia is a style of music and dance, originally from the Caribbean coast of Colombia. It was born out of a mix of cultures, bringing together the music of Indigenous communities, enslaved Africans and Spanish colonizers. Colombian Cumbia carries all three in its instruments, percussions and melodies.</p>
+      <p>Cumbia is a style of music and dance, originally from the Caribbean coast of Colombia. It was born out of a mix of cultures, bringing together the music of Indigenous communities, enslaved Africans and Spanish colonizers.</p>
+      <div class="gallery">
 
-      <h3>Music of resistance</h3>
-      <p>Cumbia was made by marginalized people who were enslaved and colonized but kept their culture alive through music and dance. To this day, cumbia is the music of working people across the continent. </p>
+              <img src="celso.jpg" alt="Celso Piña playing accordion" style="object-position: 30% 30%" loading="lazy">
+        <img src="cholombiano.png" alt="Cholombianos dancing" loading="lazy">
+        <img src="cumbiaAllStars.jpg" alt="Cumbia all stars in the jungle." loading="lazy">
+        <img src="damas.jpg" alt="The cumbia villera band damas gratis, playing the Keytar, an incredibly underrated instrument." loading="lazy">
+      </div>
 
-      <h3>Music of unity</h3>
-      <p>From Colombia, cumbia made it to Mexico, Perú, Argentina and Chile. Every place made cumbia its own, but two things stay the same: (1) Cumbia is the sound of resilience, of the working class, of the pueblos and barrios. (2) At some point during every cumbia song someone has to shout the words CUMBIAAAAAA.
+      <h2>Music of resistance</h2>
+      <p>Cumbia was created by marginalized people. Enslaved and colonized, but determined to keep their culture alive through music and dance. To this day, cumbia is the music of working people across the continent. </p>
+ </p>
+      <h2>Music of unity</h2>
+      <p>Cumbia is the rhythm that unites people across the continent. From Colombia, cumbia made it to Mexico, Perú, Argentina and Chile. Every place made cumbia its own, but two things stay the same: (1) Cumbia is the sound of resilience, of the working class. (2) At some point during every cumbia song, someone has to shout the words CUMBIAAAAAA.
       
-      Cumbia is the rhythm that unites people across the continent.</p>
+  
       
             <h2>Cumbia y Palestina</h2>
 
