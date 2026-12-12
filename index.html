@@ -2,215 +2,237 @@
 <html lang="en">
 <head>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Cumbia for Palestine</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">  
+       <title>Cumbia for Palestine</title>
   <meta name="description" content="CUMBIA FOR PALESTINE: On Feburary 13th, help us write our love letter from Latinamerica to Palestine. Dance and donate money to re-build the healthcare system in Gaza.">
-  <script>document.documentElement.classList.add('js');</script>
-  <style>
+  <script> document.documentElement.classList.add('js');  </script>
+  
+<style>
     :root {
-      --bg: #0b3d2e;       
-      --fg: #eaf4e4;       
-      --muted: #a9c7b5;
-      --line: #2f6a54;
+       --bg: #0b3d2e;       
+       --fg: #eaf4e4;       
+       --muted: #a9c7b5;
+        --line: #2f6a54;
       --accent: #ff5468;   
-      --mark: #ffd45e;     
-      --display: "Georgia", "Georgia", serif;
-      --body: "Helvetica", system-ui, -apple-system, "Segoe UI", sans-serif;
-      color-scheme: dark;
-    }
+      --mark: #ffd45e;    
+      
+          --display: "Georgia", "Georgia", serif;
+           --body: "Geist", system-ui, -apple-system, "Geist", sans-serif;
+      color-scheme: dark;}
     * { box-sizing: border-box; }
-    html { scroll-behavior: smooth; }
-    body {
+             html { scroll  - behavior: smooth; }
+body{
       margin: 0;
       background: var(--bg);
       color: var(--fg);
-      font-family: var(--body);
+      font   -   family: var(--body);
       font-size: 1.15rem;
-      line-height: 1.65;
-    }
+      line-height: 1.65;}
+      
     a { color: inherit; text-underline-offset: 0.2em; text-decoration-color: var(--accent); text-decoration-thickness: 2px; }
-    a:focus-visible { outline: 3px solid var(--accent); outline-offset: 4px; }
-    ::selection { background: var(--accent); color: var(--bg); }
+    a:focus-visible { outline: 3px solid var(--accent); outline-offset: 4px; }   
+    ::selection { background: var(--accent); color: var(--bg); }  
 
-    header {
+header {
       display: flex;
       justify-content: space-between;
       align-items: center;
       flex-wrap: wrap;
       max-width: 48rem;
       margin: 0 auto;
-      padding: 1.5rem 1.5rem 0;
-    }
-    .brand { font-family: var(--display); font-size: 1.35rem; color: var(--accent); text-decoration: none; }
-    body[data-view="home"] .brand { visibility: hidden; }
-    nav { display: flex; gap: 1.75rem; font-weight: bold; }
-    nav a { text-decoration: none; padding-bottom: 0.2em; border-bottom: 3px solid transparent; }
-    nav a:hover { border-bottom-color: var(--line); }
-    nav a[aria-current="page"] { border-bottom-color: var(--accent); }
+      padding: 1.5rem 1.5rem 0; }
+           .brand { font-family: var(--display); font-size: 2.5rem; color: var(--accent); text-decoration: none; }
+           body[data-view="home"] .brand { visibility: hidden; }
+           nav { display: flex; gap: 1.75rem; font   - weight: bold; }
+                nav a { text-decoration: none; padding-bottom: 0.2em; border-bottom: 4px solid transparent; }
+             nav a:hover { border-bottom-color: var(--line); }
+             nav a[aria-current="page"] { border-bottom-color: var(--accent);}
 
-    main { max-width: 48rem; margin: 0 auto; padding: 0 1.5rem 6rem; }
-    .js section { display: none; }
+main { max-width: 48rem; margin: 0 auto; padding: 0 1.5rem 6rem; }
+  .js section { display: none; }
     .js section.active { display: block; }
 
-    h1, h2 { font-family: var(--display); font-weight: normal; color: var(--accent); }
+h1, h2 { font-family: var(--display); font-weight: normal; color: var(--accent);}
     h1 {
-      margin: 0;
+     margin: 0;
       font-size: clamp(3rem, 15vw, 6.5rem);
-      line-height: 1;
+      line-height: 1; 
+        letter-spacing: -2px;
 
-    }
-    #home .hero { padding: 14vh 0 3rem; }
-    h2 { font-size: 2rem; margin: 3.5rem 0 0.75rem; line-height: 1.15; }
-    section > h2:first-child { margin-top: 3rem; }
+      }
+#home .hero {padding: 14vh 0 3rem; }
+         h2 { font-size: 2rem; margin: 3.5rem 0 0.75rem; line-height: 1.15; }
+        section > h2:first-child { margin-top: 3rem; }
     h3 { font-size: 1.2rem; font-weight: bold; margin: 2rem 0 0.25rem; }
-    p { margin: 0 0 1rem; max-width: 38rem; }
-    .lede { font-size: 1.4rem; max-width: 30rem; margin-top: 2.25rem; }
+       p { margin: 0 0 1rem; max-width: 38rem; }
+            .lede {font-size: 1.4rem; max-width: 30rem; margin-top: 2.25rem; } 
 
-    dl.details { margin: 2rem 0 0; display: grid; grid-template-columns: 8.5rem 1fr; gap: 0.5rem 1rem; border-top: 3px solid var(--accent); padding-top: 1.25rem; }
-    dl.details dt { color: var(--muted); }
-    dl.details dd { margin: 0; font-weight: bold; }
+dl.details {margin: 2rem 0 0; display: grid; grid-template-columns: 8.5rem 1fr; gap: 0.5rem 1rem; border-top: 3px solid var(--accent); padding-top: 1.25rem; }
+dl.details dt {color: var(--muted); }
+ dl.details dd {margin: 0; font-weight: bold; }
 
-    ul.schedule { list-style: none; margin: 1.5rem 0 0; padding: 0; }
-    ul.schedule li { display: grid; grid-template-columns: 8.5rem 1fr; gap: 1rem; padding: 1rem 0; border-top: 1px solid var(--line); }
-    ul.schedule li:last-child { border-bottom: 1px solid var(--line); }
-    ul.schedule .time { color: var(--accent); font-weight: bold; }
-    ul.schedule strong { font-weight: bold; }
-    ul.schedule span.what { display: block; color: var(--muted); }
+  ul.schedule { list-style: none; margin: 1.5rem 0 0; padding: 0; }
+   ul.schedule li {display: grid; grid-template-columns: 8.5rem 1fr; gap: 1rem; padding: 1rem 0; border-top: 1px solid var(--line); }
+   ul.schedule li:last-child { border-bottom: 1px solid var(--line); }
+   ul.schedule .time { color: var(--accent); font-weight: bold; }
+   ul.schedule strong {font-weight: bold; }
+   ul.schedule span.what { display: block; color: var(--muted); }
+   
 
-    .shout { font-family: var(--display); font-weight: 700; letter-spacing: -0.02em; font-size: clamp(1.4rem, 6.5vw, 2.6rem); line-height: 1.1; color: var(--accent); margin: 1.25rem 0 0; max-width: none; overflow-wrap: anywhere; }
 
-    .after { margin-top: 2rem; font-weight: bold; }
+        .grito { font-family: var(--display); font-weight: 700; letter-spacing: -0.02em; font-size: clamp(1.4rem, 6.5vw, 2.6rem); line-height: 1.1; color: var(--accent); margin: 1.25rem 0 0; max-width: none; overflow-wrap: anywhere; } 
 
-    .w1 { color: #ff4a5e; }
-    .w2 { color: #ffffff; }
-    .w3 { color: #3fd68a; }
+  .after { margin-top: 2rem; font-weight: bold; }
+  
+  <!-- Esto para poder cambiar los colores de cada palabra y poner los colores de palestina  -->
+
+     .w1 {color: #ff4a5e;}
+     .w2 {color: #ffffff;}
+     .w3 {color: #3fd68a;}
 
     .gallery { display: grid; grid-template-columns: 1fr 1fr; gap: 0.75rem; margin: 2rem 0 0.5rem; }
     .gallery img { display: block; width: 100%; aspect-ratio: 4 / 3; object-fit: cover; background: var(--line); }
 
-    .todo { background: var(--mark); color: #1a1a1a; padding: 0 0.25em; border-radius: 3px; }
+.todo { background: var(--mark); color: #1a1a1a; padding: 0 0.25em; border-radius: 3px; }
 
-    @media (max-width: 30rem) {
+ @media (max-width: 30rem) {
       dl.details, ul.schedule li { grid-template-columns: 1fr; gap: 0.1rem; }
       .gallery { grid-template-columns: 1fr; }
       dl.details dd { margin-bottom: 0.75rem; }
-    }
+ }
     @media (prefers-reduced-motion: reduce) {
       html { scroll-behavior: auto; }
     }
+    
   </style>
 </head>
 <body data-view="home">
 
-  <header>
+<header>
     <a class="brand" href="#home"><span class="w1">Cumbia</span> <span class="w2">for</span> <span class="w3">Palestine</span></a>
-    <nav aria-label="Main">
-      <a href="#program" data-tab="program">Program</a>
+    <nav  aria-label="Main">
+             <a href="#program" data-tab="program">Program</a>
       <a href="#what-is-cumbia" data-tab="what-is-cumbia">What is cumbia?</a>
-    </nav>
+    </nav>   
   </header>
 
-  <main>
+          <main>
 
     <!-- HOME -->
-    <section id="home" class="active">
+    
+<section id="home" class="active">
+  
       <div class="hero">
         <h1><span class="w1">Cumbia</span> <span class="w2">for</span><br><span class="w3">Palestine</span></h1>
-        <p class="lede"> Eat, dance, eat some more and keep dancing. Fall in love with Cumbia. All proceeds will go to <a href="https://doctorsagainstgenocide.org/" rel="noopener">Doctors Against Genocide</a>.</p>
-      </div>
+        <p class="lede"> Eat, dance, eat some more and keep dancing. Come and fall in love with Cumbia in an event where all proceeds will go to <a href="https://doctorsagainstgenocide.org/" rel="noopener">Doctors Against Genocide</a>.</p> 
+       </div>
 
       <dl class="details">
-        <dt>Date</dt><dd>Saturday, February&nbsp;13, 2027</dd>
-        <dt>Time</dt><dd>6&nbsp;PM to 11&nbsp;PM, then club night until 3&nbsp;AM</dd>
-        <dt>Place</dt><dd><a href="https://moriskapaviljongen.se" rel="noopener">Moriskan</a> (Moriska Paviljongen)<br>Norra Parkgatan 2, 214&nbsp;22 Malmö<br>In Folkets Park</dd>
-        <dt>Tickets</dt><dd><a href="https://billetto.se/en/e/cumbia-for-palestine-biljetter-2104618?utm_source=organiser&amp;utm_medium=share&amp;utm_campaign=copy_link&amp;utm_content=2104618" rel="noopener">Buy tickets on Billetto</a></dd>
+               <dt>Date</dt><dd>Saturday, February&nbsp;13, 2027</dd>
+               <dt>Time</dt><dd>6&nbsp;PM to 11&nbsp;PM, then club night until 3&nbsp;AM</dd>
+             <dt>Place</dt><dd><a href="https://moriskapaviljongen.se" rel="noopener">Moriskan</a> (Moriska Paviljongen)<br>Norra Parkgatan 2, 214&nbsp;22 Malmö<br>In Folkets Park</dd>
+             <dt>Tickets</dt><dd><a href="https://billetto.se/en/e/cumbia-for-palestine-biljetter-2104618?utm_source=organiser&amp;utm_medium=share&amp;utm_campaign=copy_link&amp;utm_content=2104618" rel="noopener">Buy tickets on Billetto</a></dd>
       </dl>
 
-      <h2>Why should I care about this?</h2>
-      <p>Cumbia is an important part of the history of Latinamerican cultural expression.
-      It is also incredibly fun!</p>
-      <p> Come and and take part in the tradition that unites latines across the continent:</p>
-      <p class="shout">CUMBIAAAAAAAAAAA</p>
+   <h2>Why should I care about this?</h2>
+           <p>Cumbia is an important form of cultural expression that is shared across countries in Latinamerica.
+               It is also incredibly fun!</p>
+      <p> Join us in the tradition that unites latines across the continent:</p>
+             <p class="grito">CUMBIAAAAAAAAAAA</p>
 
-      <h2>Dancing against genocide</h2>
-      <p>All proceeds from the event will go to <a href="https://doctorsagainstgenocide.org/" rel="noopener">Doctors Against Genocide</a> in order to help rebuild the healthcare system in Gaza.</p>
+             <h2>Dancing against genocide</h2>
+       <p>All proceeds from the event will go to <a href="https://doctorsagainstgenocide.org/" rel="noopener">Doctors Against Genocide</a> in order to help rebuild the healthcare system in Gaza.</p>
 
-      <h2>Times and tickets</h2>
-      <p>The event will start at 6&nbsp;PM and will continue until 11&nbsp;PM. From 11&nbsp;PM to 3&nbsp;AM there will be a club night at Moriskan with Cumbia DJs and other Latinamerican beats. Tickets for CUMBIA FOR PALESTINE are valid for the club night, as long as you enter before 11&nbsp;PM.</p>
-      <p>The money from all CUMBIA FOR PALESTINE tickets will go towards <a href="https://doctorsagainstgenocide.org/" rel="noopener">Doctors Against Genocide</a>. For tickets bought directly at the venue on the day of the event, only those bought before 11&nbsp;PM will go to CUMBIA FOR PALESTINE.</p>
+                <h2>Times and tickets</h2>
+          <p>The event will start at 6&nbsp;PM and will continue until 11&nbsp;PM. From 11&nbsp;PM to 3&nbsp;AM there will be a club night at Moriskan with Cumbia DJs and other Latinamerican beats. Tickets for CUMBIA FOR PALESTINE are valid for the club night, as long as you enter before 11&nbsp;PM.</p>
+        <p>The money from all CUMBIA FOR PALESTINE tickets will go towards <a href="https://doctorsagainstgenocide.org/" rel="noopener">Doctors Against Genocide</a>. For tickets bought directly at the venue on the day of the event, only those bought before 11&nbsp;PM will go to CUMBIA FOR PALESTINE.</p>
 
-      <h2>Where?</h2>
-      <p>Moriskan is in the middle of Folkets Park in Malmö, at Norra Parkgatan 2. <a href="https://www.google.com/maps/search/?api=1&amp;query=Moriska+Paviljongen+Norra+Parkgatan+2+Malm%C3%B6" rel="noopener">Open in Google Maps</a>.</p>
+    <h2>Where?</h2>
+        <p>Moriskan is inside Folkets Park in Malmö, at Norra Parkgatan 2. <a href="https://www.google.com/maps/search/?api=1&amp;query=Moriska+Paviljongen+Norra+Parkgatan+2+Malm%C3%B6" rel="noopener">Open in Google Maps</a>.</p>  
 
-      <h2>Organized by</h2>
+ <h2>Organized by</h2>
       <p><a href="https://www.instagram.com/latinos_for_palestine/" rel="noopener">Latinos for Palestine</a>, <a href="https://www.instagram.com/asociacioncasasur/" rel="noopener">Asociación Casa Sur</a>, and <a href="https://imagenes.se/" rel="noopener">Imágenes del Sur</a>.</p>
-    </section>
+    
+</section>
 
     <!-- PROGRAM -->
-    <section id="program">
+    
+    
+<section id="program">
       <h2>Program</h2>
-      <p>This is a preliminary schedule only!</p>
-      <ul class="schedule">
-        <li><span class="time">6&ndash;8&nbsp;PM</span><div><strong>MERCADITO</strong><span class="what">Come buy your favorite Latinamerican products from local providers!</span></div></li>
+      <p>This is a preliminary schedule only! </p>
+   <ul class="schedule">
+        
+        <li><span class="time">6&ndash;8&nbsp;PM</span><div><strong>MERCADITO</strong><span class="what"> Get your favorite Latinamerican products and treats</span></div></li>
+        
         <li><span class="time">8&ndash;9&nbsp;PM</span><div><strong>DANCE DANCE DANCE</strong><span class="what">Cumbia dance performances.</span></div></li>
+       
         <li><span class="time">9&ndash;11&nbsp;PM</span><div><strong>LIVE CUMBIA</strong><span class="what">Live Cumbia band playing through various Cumbia styles from across the continent.</span></div></li>
+        
         <li><span class="time">11&nbsp;PM&ndash;3&nbsp;AM</span><div><strong>CUMBIA DJs</strong><span class="what">Club night starts, with Cumbia and other latin beats at Moriskan.</span></div></li>
-      </ul>
+    </ul>
       <p class="after"><a href="https://billetto.se/en/e/cumbia-for-palestine-biljetter-2104618?utm_source=organiser&amp;utm_medium=share&amp;utm_campaign=copy_link&amp;utm_content=2104618" rel="noopener">Buy tickets on Billetto</a></p>
     </section>
 
-    <!-- WHAT IS CUMBIA -->
-    <section id="what-is-cumbia">
+    <!  -   - Siguiente seccion explicando la cumbia -->
+    <section id="what-is-cumbia"> 
       
       <h2>CUMBIA CUMBIA CUMBIA CUMBIA</h2>
       
-                          <img src="cumbiaColombia2.jpg" alt="colombian couple dance" style="width: 35vw; min-width: 330px;" loading="lazy">
+                          <img src="cumbiaColombia2.jpg" alt="colombian couple dancing" style="width: 35vw; min-width: 330px;" loading="lazy">
 
-      <p>Cumbia is a style of music and dance, originally from the Caribbean coast of Colombia. It was born out of a mix of cultures, bringing together the music of Indigenous communities, enslaved Africans and Spanish colonizers.</p>
-      <div class="gallery">
+   <p>Cumbia is a style of music and dance that originated in the Caribbean coast of Colombia. It was born out of a mix of cultures, bringing together the music of Indigenous communities, enslaved Africans, and the Spanish colonizers.</p>
 
-              <img src="celso.jpg" alt="Celso Piña playing accordion" style="object-position: 30% 30%" loading="lazy">
-        <img src="cholombiano.png" alt="Cholombianos dancing" loading="lazy">
-        <img src="cumbiaAllStars.jpg" alt="Cumbia all stars in the jungle." loading="lazy">
-        <img src="damas.jpg" alt="The cumbia villera band damas gratis, playing the Keytar, an incredibly underrated instrument." loading="lazy">
-      </div>
+<div class="gallery">
 
-      <h2>Music of resistance and unity</h2>
-      <p>Cumbia was created by marginalized people who were determined to keep themselves and their culture alive through music and dance. Over time, the music adapted to its suroundings and incorporated instruments from other musical traditions such as the flute, the accordeon, the keybard and the electric guitar.</p>
+    <img src="celso.jpg" alt="Celso Piña killing it with the accordion" style="object-position: 30% 30%" loading="lazy">
+   <img src="cholombiano.png" alt="Cholombianos dancing" loading="lazy">
+    <img src="cumbiaAllStars.jpg" alt="Cumbia all stars hanging out in the jungle." loading="lazy">
+    <img src="damas.jpg" alt="The cumbia villera band damas gratis, playing the Keytar, an incredibly underrated instrument." loading="lazy">
+   
+</div>
+
+          
+           <h2>Music of  resistance and unity</h2>
+           
+      <p>Cumbia was created by marginalized people who were determined to keep themselves and their culture alive. Over time, the music and the people making it adapted to their suroundings and incorporated instruments from other musical traditions such as the flute, the accordeon, the keybard and the electric guitar.</p>
       
-      <p>From Colombia, cumbia spread to Mexico, Perú, Argentina and Chile. Every place made cumbia its own, but two things didn't change: (1) Cumbia remains the sound of resilience of the working class. (2) At some point during every cumbia song, someone has to shout the word CUMBIAAAAAA.
+        <p>The music spread from Colombia to Mexico, Perú, Argentina and Chile. Every place made cumbia its own, developing new forms of dancing to and bonding around cumbia. However, two things haven't changed: (1) Everywhwere it goes, cumbia becomes strongly associated with the working class. (2) At some point during every cumbia song, someone has to grito the word CUMBIAAAAAA.
       
   
-      
             <h2>Cumbia y Palestina</h2>
 
       <p>Cumbia belongs to those who refuse to be erased. Because of this, on this Valentine's day, we want to share the loving gift of cumbia with everyone who is a friend to the Palestinian people. To stand in solidarity with them, dance with them, and do whatever we can to help rebuild their healthcare system.</p>
     </section>
 
-  </main>
+      </main>
 
-  <script>
-    (function () {
+
+<script>
+    
+  (function () {
       var views = ['home', 'program', 'what-is-cumbia'];
-      var tabs = document.querySelectorAll('nav a[data-tab]');
+        var tabs = document.querySelectorAll('nav a[data-tab]');
 
-      function show() {
-        var id = location.hash.replace('#', '');
-        if (views.indexOf(id) === -1) id = 'home';
+      function show(){
+        var id  = location.hash.replace('#', '');
+            if (views.indexOf(id) === -1) id = 'home';
         views.forEach(function (v) {
-          document.getElementById(v).classList.toggle('active', v === id);
+          document.getElementById(v).classList.toggle('active', v ===  id);
         });
         tabs.forEach(function (t) {
           if (t.dataset.tab === id) t.setAttribute('aria-current', 'page');
-          else t.removeAttribute('aria-current');
+            else t.removeAttribute('aria-current');
         });
         document.body.dataset.view = id;
         window.scrollTo(0, 0);
-      }
+   }
 
       window.addEventListener('hashchange', show);
       show();
-    })();
-  </script>
-</body>
+      })();
+       </script>
+
+      </body>
+      
 </html>
