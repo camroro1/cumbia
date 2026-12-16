@@ -1,132 +1,184 @@
 <!DOCTYPE html>
+
+
+
 <html lang="en">
+  
+  
 <head>
+  
+  
+  
+  
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-   <title>Cumbia for Palestine</title>
+  
+ <meta name="viewport" content="width=device-width, initial-scale=1">
+  
+  
+                                                                                   <title>Cumbia for Palestine</title>
+  
+                                                                                   
   <meta name="description" content="CUMBIA FOR PALESTINE: On February 13th, help us write our love letter from Latinamerica to Palestine. Dance and donate money to re-build the healthcare system in Gaza.">
       
-       <script>document.documentElement.classList.add('js');</script>
+       <script>document.documentElement.classList.add('js'); 
+       </script>
 
-  <style>
-    :root {
-      --bg: #0b3d2e;
-      --fg: #eaf4e4;
-      --muted: #a9c7b5;
-       --line: #57ad68;
-      --accent: #ff5468;
-      --mark: #ffd45e;
+         <style>
+          :root{
+            --bg: #0b3d2a;  
+            --fg: #eaf4e4; 
+            --muted: #a9c7b5; 
+            --line: #57ad68; 
+            --accent: #ff5468; 
+            --mark: #ffd45e; 
 
        --display: Georgia, serif;
       --body: "Geist", system-ui, -apple-system, sans-serif;
-      color-scheme: dark;
+      color-scheme: light;
     }
 
-    * { box-sizing: border-box; }
 
-    html { scroll-behavior: smooth; }
 
-    body {
-      margin: 0;
+     * { box-sizing: border-box; }
+
+    html{ scroll-behavior: smooth; }
+
+	/* con esto creo un elemento que hcae que la palabra cumbia salga re grande, lo ponemos en la sección de what is cumbia */
+
+    .grito{
+      font-family: var(--display);font-weight: 700; 
+      letter-spacing: -0.02em; font-size: clamp(1.4rem, 6.5vw, 2.6rem); 
+      line-height: 1.1; color: var(--accent); 
+      margin: 1.25rem 0 0; 
+      max-width: none; 
+      overflow-wrap: anywhere; } 
+  
+  
+    body{margin: 0;
 
       background: var(--bg);
-           color: var(--fg);
+      color: var(--fg);
       font-family: var(--body);
-      font-size: 1.15rem;
-      line-height: 1.65;
+      font-size: 1.15rem; 
+      line-height: 1.65; 
+      
+    }
+
+           a{color: inherit;
+             text-underline-offset: 0.2em; 
+              text-decoration-color: var(--accent); 
+             text-decoration-thickness: 2px;} 
+  
+        a:focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; }
+        ::selection { background: var(--accent); color: var(--bg); }  
+
+    /* header + navigation specifics start here */
      
- }
 
-    a {
-           color: inherit;
-      text-underline-offset: 0.2em;
-      text-decoration-color: var(--accent);
-      text-decoration-thickness: 2px;
-  }
-    a:focus-visible { outline: 3px solid var(--accent); outline-offset: 4px; }
-    ::selection { background: var(--accent); color: var(--bg); }
 
-    /* header + navigation specifics */
-    header {
-       display: flex;
-    justify-content: space-between;
-      align-items: left;
-      flex-wrap: wrap;
-      max-width: 48rem;
-      margin: 0 auto;
-   padding: 0.5rem 0.5rem 0;
- }
- 
-     /* con esto cuadro como se van a ver las letras de CFP */
-
-    .brand {
-      font-family: var(--display);
-       font-size: 2.5rem;
-      color: var(--accent);
-      text-decoration: none; }
-
-    nav { display: flex; gap: 1rem; font-weight: bold; }
-    nav a {
+      nav{ display: flex; gap: 1rem; font-weight: bold; } 
+    nav a{
       text-decoration: none;
        padding-bottom: 0.2em;
-      border-bottom: 4px solid transparent;
-}
-    nav a:hover { border-bottom-color: var(--line); }
-    nav a[aria-current="page"] { border-bottom-color: var(--accent); }
+      border-bottom: 4px solid transparent;} 
+           nav a:hover { border-bottom-color: var(--line); } 
+           
+        nav a[aria-current="page"] { border-bottom-color: var(--accent); }
+        
+        
+          header{
+       display: flex;
+       justify-content: space-between;
+       align-items: left; 
+       flex-wrap: wrap; 
+       max-width: 48rem; 
+       margin: 0 auto; 
+       padding: 0.5rem 0.5rem 0; } 
 
     main { max-width: 48rem; margin: 0 auto; padding: 0 1.5rem 6rem; }
 
-   /* only one "page" visible at a time when js is on */
-    .js section { display: none; }
-      .js section.active { display: block; }
+      /* only one page visible at a time when js is on */
+      .js section { display: none; } 
+      .js section.active { display: block; } 
 
     /* type */
-     h1, h2 {
-      font-family: var(--display);
-      font-weight: normal;
-      color: var(--accent);
-  }
+    
+             h1,h2 { 
+             font-family: var(--display); 
+             font-weight: normal; 
+             color: var(--accent); 
+}
   
    	/* esto cuadra los estilos de los tipos de headers, asi puedo hacer que las letras aparezcan más pegadas */
 
   
-      h1 {
-        margin: 0;
-       font-size: clamp(3rem, 15vw, 6.5rem);
-      line-height: 1;
-       letter-spacing: -2px;}
+      h1{  
+        margin: 0; 
+       font-size: clamp(3rem, 15vw, 6.5rem); 
+      line-height: 1; 
+       letter-spacing: -2px;}  
+       
+       
 
-    h2 { font-size: 2rem; margin: 3.5rem 0 0.75rem; line-height: 1.15; }
-    section > h2:first-child { margin-top: 3rem; }
-    p { margin: 0 0 1rem; max-width: 38rem; }
+    h2{ font-size: 2rem; margin: 3.5rem 0 0.75rem; line-height: 1.15; }
+   
+           section > h2:first-child { margin-top: 3rem; } 
+           p { margin: 0 0 1rem; max-width: 38rem; }  
 
 
  	/* detalles para cuadrar el estilo de la primera parte del home */
 
     #home .hero { padding: 5vh 0 3rem; }
-    .lede { font-size: 1.4rem; max-width: 40rem; margin-top: 2.25rem; }
+    .lede { font-size: 1.4rem; max-width: 40rem; margin-top: 2.25rem; }   
+  
+  
+   /* esto cuadra las propiedadesc de las imagenes para la pagina de cumbia */
+   
+    
+                  .portrait{ width: 45vw; min-width: 330px; } 
+                   .gallery{  
+                     display: grid; 
+  grid-template-columns: auto auto ;      gap: 0.5rem;
+      margin: 0rem 0 0rem;
+
+      
+    }
+    
+    .gallery img{
+          display: block; 
+          width: 100%;
+             aspect-ratio: 4/3;  
+             object-fit: cover; 
+         
+  bottom: ;ackground: var(--line);}
+
+    @media (max-width: 20rem) {
+      dl.details, ul.schedule li { grid-template-columns: 1fr; gap: 0.1rem; }
+      dl.details dd { margin-bottom: 0.75rem; }
+      .gallery { grid-template-columns: 1fr; }
+    }
 
  	/* detalles para cuadrar el estilo de la segunda parte del home */
  
        dl.details {
           margin: 0rem 0 0;
-        display: grid;
-        grid-template-columns: 8.5rem 1fr;
-       gap: 0.5rem 1rem;
-           border-top: 3px solid var(--accent);
+        display: grid; 
+        grid-template-columns: 8.5rem 1fr; 
+       gap: 0.5rem 1rem; 
+           border-top: 3px solid var(--accent); 
           padding-top: 1.25rem;
         }
  
 
     dl.details dt { color: var(--muted); }
-    dl.details dd { margin: 0; font-weight: bold; }
+     dl.details dd { margin: 0; font-weight: bold; }
 
      	/*  para cuadrar el estilo del programa */
 	
     ul.schedule { list-style: none; margin: 1.5rem 0 0; padding: 0; }
     ul.schedule li {
-      display: grid;
-       grid-template-columns: 8.5rem 1fr;
+      display: grid;  
+       grid-template-columns: 8.5rem 1fr;  
        gap: 1rem;   padding: 1rem 0;
 
       border-top: 1px solid var(--line);
@@ -136,69 +188,37 @@
 
         ul.schedule li:last-child { border-bottom: 1px solid var(--line); }
         ul.schedule .time { color: var(--accent); font-weight: bold; }
+        
         ul.schedule .what { display: block; color: var(--muted); }
 
-	/* con esto creo un elemento que hcae que la palabra cumbia salga re grande */
 
-    .grito {
-      font-family: var(--display);font-weight: 700;
-      letter-spacing: -0.02em; font-size: clamp(1.4rem, 6.5vw, 2.6rem);
-      line-height: 1.1; color: var(--accent);
-      margin: 1.25rem 0 0;
-      max-width: none;
-      overflow-wrap: anywhere;
-  }
 
     .after { margin-top: 2rem; font-weight: bold; }
 
   
                  /* con esto puedo ponerle un color por palabra para aque cuadre con la bandera palestina*/
                  
-        .w1 { color: #ff4a5e;  }
-        .w2 { color: #ffffff; }
-        .w3 { color: #3fd68a; }
-
-           /* esto cuadra las propiedadesc de las imagenes para la pagina de cumbia */
-    
-                  .portrait { width: 35vw; min-width: 330px; }
-                   .gallery {
-                     display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 0.75rem;
-      margin: 2rem 0 0.5rem;
+        .w1 { color: #ff4a5e;  } 
+        .w2 { color: #ffffff; }  
+        .w3 { color: #3fd68a; } 
 
       
-    }
-    
-  .gallery img {
-      display: block;
-      width: 100%;
-        aspect-ratio: 4 / 3;
-         object-fit: cover;
-         
-  background: var(--line);}
-
-    @media (max-width: 30rem) {
-      dl.details, ul.schedule li { grid-template-columns: 1fr; gap: 0.1rem; }
-      dl.details dd { margin-bottom: 0.75rem; }
-      .gallery { grid-template-columns: 1fr; }
-    }
-
   
   </style>
-</head>
+  
+ </head>
 
 
 
     <header>
       
-    <nav aria-label="Main">
-      <a href="#home" data-tab="home">Home</a>
+    <nav aria-label="Main"> 
+      <a href="#home" data-tab="home">Home</a> 
+     <a href="#what-is-cumbia" data-tab="what-is-cumbia">What is Cumbia?</a> 
 
       <a href="#program" data-tab="program">Program</a>
                   <a href="#artists-and-vendors" data-tab="artists-and-vendors">Artists and Vendors</a>
 
-     <a href="#what-is-cumbia" data-tab="what-is-cumbia">What is cumbia?</a>
       </nav>
     </header>
 
@@ -229,19 +249,6 @@
 
     <!-- acuerdese que las secciones menores empiezan con h2, laws propiedades estan arriba -->
 
-
-               <h2>Why should I care about this?</h2>
-           
-           
-      <p>Cumbia is an important part of the history of Latin American cultural expression. It was born when indigenous and black traditions came into contact with the culture of the Spanish colonizers in the Caribbean region of Colombia. Cumbia is life, resistance, and community. 
-      <p>It is a contagious rhythm without borders that spread across the continent, bringing about cumbia villera in Argentina, cumbia sonidera in México, cumbia amazónica in Perú, among many others. It's a never ending party that makes everyone want to shout:</p>
-     
-     
-         <!-- esto sale grande por la class quec se crea arriba, depronto lo puedo usar para otra cosa? -->
-
-
-                                     <p class="grito">CUMBIAAAAAAAAAAA</p>
-      
       
 
                        <h2>Dancing in solidarity</h2>
@@ -271,6 +278,50 @@
       and <a href="https://imagenes.se/" rel="noopener">Imágenes del Sur</a>.</p>
 
          </section>
+         
+         <section id="what-is-cumbia">
+      
+                          <h2>CUMBIA CUMBIA CUMBIA CUMBIA</h2>
+
+   <img class="portrait" src="cumbiaColombia2.jpg" alt="Colombian couple dancing" loading="lazy">
+
+        <p>Cumbia is a style of music and a form of dance that originated in the Caribbean coast of Colombia. 
+It was born when indigenous and African traditions were forced to come into contact with the culture of the Spanish colonizers, and it is now an integral part of the history of Latin American cultural expression. 
+Cumbia is a joyus, fearless celebration of the resilience and spirit of the opressed people of Colombia.</p>
+
+ <div class="gallery">
+        
+        
+         <img src="celso.jpg" alt="Celso Piña con su acordeón" loading="lazy">
+    <img src="cholombiano.png" alt="Cholombianos bailando" loading="lazy">
+    <img src="cumbiaAllStars.jpg" alt="Cumbia all stars hanging out in the jungle." loading="lazy">
+    <img src="damas.jpg" alt="damas gratis, playing the Keytar, an incredibly underrated instrument." loading="lazy">
+ 
+        
+ </div>
+
+           <h2>Music of resistance and unity</h2>
+ 
+
+         <p>Cumbia was created by marginalized people who were determined to keep themselves and their culture alive. 
+         Over time, the music and the people making it adapted to their surroundings and incorporated instruments and inspiration from other musical traditions. 
+         Cumbia embraced the flute. It re-imagined what an accordion should sound like. It took urban instruments like the keyboard and the electric bass and guitar and made them sound like they belonged in the Amazon jungle.</p>
+
+           <p>Over the course of the 20th century, the music spread from Colombia to Cuba, México, Panamá, Perú, Argentina, Chile and everywhere else in the continent. Every place made cumbia its own, developing new forms of dancing to and bonding around cumbia, such as cumbia villera in Argentina, cumbia sonidera in México, cumbia amazónica in Perú, among many others. 
+            Through its development over time, two things haven't changed: (1) Everywhere it goes, cumbia is embraced by the working class and it becomes a symbol of the people. 
+           (2) At some point during every cumbia song, someone has to shout the word:</p>
+           
+                                                <p class="grito">CUMBIAAAAAAAAAAA</p>
+
+
+
+
+             <h2>Cumbia y Palestina</h2>
+
+
+              <p>Cumbia belongs to those who refuse to be erased. Because of this, on this Valentine's day, we want to share the loving gift of cumbia with everyone who is a friend to the Palestinian people. To stand in solidarity with them, dance with them, and do whatever we can to help rebuild their healthcare system.</p>
+    
+  </section>
 
        <!-- program -->
        
@@ -282,11 +333,13 @@
 
                <ul class="schedule">
         <li>
-               <span class="time">6&ndash;8&nbsp;PM</span>
+               <span class="time">6&ndash;8&nbsp;PM </span> 
+               
           <div><strong>MERCADITO</strong><span class="what">Get your favorite Latinamerican products and treats</span></div>
         </li>
         <li>
           <span class="time">8&ndash;9&nbsp;PM</span>
+          
           <div><strong>DANCE DANCE DANCE</strong><span class="what">Cumbia dance performances.</span></div>
          </li>
          <li>
@@ -295,7 +348,7 @@
          </li>
         <li>
           <span class="time">11&nbsp;PM&ndash;3&nbsp;AM</span>
-          <div><strong>CUMBIA DJs</strong><span class="what">Club night starts, with Cumbia and other latin beats at Moriskan.</span></div>
+          <div><strong>CUMBIA DJs</strong><span class="what">Club night starts, with DJs playing Cumbia and other latinamerican beats.</span></div>
         </li>
            </ul>
 
@@ -324,49 +377,7 @@
 
 
 
-  <section id="what-is-cumbia">
-      
-                          <h2>CUMBIA CUMBIA CUMBIA CUMBIA</h2>
-
-   <img class="portrait" src="cumbiaColombia2.jpg" alt="Colombian couple dancing" loading="lazy">
-
-        <p>Cumbia is a style of music and a form of dance that originated in the Caribbean coast of Colombia. 
-        It was born as different cultures were brought together by the imposing force of Spanish colonialism. 
-         The traditions of indigenous communities and enslaved Africans came into contact with the music of the Spanish colonizers. This resulted in a joyus, fearless celebration of the resilience and spirit of the opressed people of Colombia.</p>
-
-<div class="gallery">
-        
-        
-         <img src="celso.jpg" alt="Celso Piña con su acordeón" loading="lazy">
-    <img src="cholombiano.png" alt="Cholombianos bailando" loading="lazy">
-    <img src="cumbiaAllStars.jpg" alt="Cumbia all stars hanging out in the jungle." loading="lazy">
-    <img src="damas.jpg" alt="damas gratis, playing the Keytar, an incredibly underrated instrument." loading="lazy">
- 
-        
- </div>
-
- <h2>Music of resistance and unity</h2>
- 
-
-         <p>Cumbia was created by marginalized people who were determined to keep themselves and their culture alive. 
-         Over time, the music and the people making it adapted to their surroundings and incorporated instruments and inspiration from other musical traditions. 
-         Cumbia embraced the flute. It re-imagined what an accordion should sound like. It took urban instruments like the keyboard and the electric bass and guitar and made them sound like they belonged in the Amazon jungle.</p>
-
-           <p>The music spread like wildfire from Colombia to Cuba, México, Panamá, Perú, Argentina, Chile and everywhere else in the continent. Every place made cumbia its own, developing new forms of dancing to and bonding around cumbia. 
-            Through its development, two things haven't changed: (1) Everywhere it goes, cumbia is embraced by the working class and it becomes a symbol of the people. 
-           (2) At some point during every cumbia song, someone has to shout the word:</p>
-           
-                                                <p class="grito">CUMBIAAAAAAAAAAA</p>
-
-
-
-
-             <h2>Cumbia y Palestina</h2>
-
-
-              <p>Cumbia belongs to those who refuse to be erased. Because of this, on this Valentine's day, we want to share the loving gift of cumbia with everyone who is a friend to the Palestinian people. To stand in solidarity with them, dance with them, and do whatever we can to help rebuild their healthcare system.</p>
-    
-  </section>
+  
 
     </main>
 
@@ -374,34 +385,27 @@
 
   <script>
   
-      // tiny hash router: show the section that matches the url hash, important, without this the sections wont appear 
+      // this script makes it so that it shows the section that matches the url hash, important, without this function the sections wont appear 
 
     (function () {
-      var views = ['home', 'artists-and-vendors','program', 'what-is-cumbia'];
+       var views = ['home','what-is-cumbia', 'artists-and-vendors','program'];
          var tabs = document.querySelectorAll('nav a[data-tab]');
 
       function show() {
      var id = location.hash.replace('#', '');
         if (views.indexOf(id) === -1) id = 'home';
 
-	views.forEach(function (v) {
-         document.getElementById(v).classList.toggle('active', v === id);
-        });
+	views.forEach(function (v) {document.getElementById(v).classList.toggle('active', v === id);});
 
         tabs.forEach(function (t) {
 
           if (t.dataset.tab === id) t.setAttribute('aria-current', 'page');
-          else t.removeAttribute('aria-current');
-          });
+          else t.removeAttribute('aria-current');});
 
-             document.body.dataset.view = id;
-        window.scrollTo(0, 0);
-        }
+             document.body.dataset.view = id; window.scrollTo(0, 0);}
 
-      window.addEventListener('hashchange', show);
-      show();
-
-    })();
+      window.addEventListener('hashchange', show);show();})();
+      
 </script>
 
    </body>
