@@ -182,6 +182,16 @@
       border-top: 1px solid var(--line);
 }
 
+	/* con esta quitamos la barra entre las dos secciones para que sea claro que es un solo time slot */
+
+    ul.schedule li2 {
+      display: grid;  
+       grid-template-columns: 8.5rem 1fr;  
+       gap: 1rem;   padding: 1rem 0;
+
+      
+}
+
 	/* estas cosas de aca cuadran la tabla del programa para uqe se vea bien la hora y el nombre del evento */
 
         ul.schedule li:last-child { border-bottom: 1px solid var(--line); }
@@ -190,6 +200,7 @@
         ul.schedule .what { display: block; color: var(--muted); }
 
 
+	/* esto creav una clase solo para poder escribir cosa que vengan con un margen arriba y esten en negrilla*/
 
     .after { margin-top: 2rem; font-weight: bold; }
 
@@ -321,27 +332,28 @@ It was born when indigenous and African traditions were forced to come into cont
        
 	<section id="program">
            <h2>Program</h2>
-           
-        <p>This is a preliminary schedule only. check this space for updates in the coming weeks!</p>
+                   <p> The event will be distributed across Moriskan, with activities in both the <b>Spegelsalen</b> (smaller room), and <b>Stora Salongen</b> (main stage).</p>
+
+        <p> <b>This is a preliminary schedule only. check this space for updates in the coming weeks!</b></p>
 
                <ul class="schedule">
         <li>
-               <span class="time">6&ndash;8&nbsp;PM </span> 
+               <span class="time">18:00 - 21:00 </span> 
                
-          <div><strong>MERCADITO</strong><span class="what">Get your favorite Latinamerican products and treats</span></div>
+          <div><strong>MERCADITO (Spegelsalen)</strong><span class="what">Get your favorite Latinamerican products and treats</span></div>
         </li>
         <li>
-          <span class="time">8&ndash;9&nbsp;PM</span>
+          <span class="time">18:00 - 22:00</span>
           
-          <div><strong>DANCE DANCE DANCE</strong><span class="what">Cumbia dance performances.</span></div>
+          <div><strong>DANCE DANCE DANCE (Stora Salongen)</strong><span class="what">Cumbia dance performances.</span></div>
          </li>
-         <li>
-          <span class="time">9&ndash;11&nbsp;PM</span>
-          <div><strong>LIVE CUMBIA</strong><span class="what">Live Cumbia band playing through various Cumbia styles from across the continent.</span></div>
-         </li>
+         <li2>
+          <span class="time"> </span>
+          <div><strong>LIVE CUMBIA (Stora Salongen)</strong><span class="what">Live Cumbia band playing through various Cumbia styles from across the continent.</span></div>
+         </li2>
         <li>
-          <span class="time">11&nbsp;PM&ndash;3&nbsp;AM</span>
-          <div><strong>CUMBIA DJs</strong><span class="what">Club night starts, with DJs playing Cumbia and other latinamerican beats.</span></div>
+          <span class="time">22:00 - 03:00 </span>
+          <div><strong>CUMBIA DJs (Spegelsalen)</strong><span class="what">Club night starts, with DJs playing Cumbia and other latinamerican beats.</span></div>
         </li>
            </ul>
 
@@ -365,6 +377,20 @@ It was born when indigenous and African traditions were forced to come into cont
         Send us an email if you are interested in participating as an artist.
     </a>
 </p>
+
+            <h2>Confirmed artists</h2>
+            
+  <p>Cumbión de Malmö: Dance performance </p>
+    <p>Fuego Peruano: Dance performance </p>
+        <p>Dancers for solidarity: Dance performance </p>
+  <p>DJ Alertz: Music, DJ set </p>
+  <p>DJ Tatta: Music, DJ set</p>
+  <p>DJ Veronica Anahí: Music, DJ set</p>
+    <p>Joya: Music, live cumbia band</p>
+
+
+          
+
 
     </section>
 
