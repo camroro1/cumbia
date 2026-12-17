@@ -45,7 +45,7 @@
 
     html{ scroll-behavior: smooth; }
 
-	/* con esto creo un elemento que hcae que la palabra cumbia salga re grande, lo ponemos en la sección de what is cumbia */
+	/* con esto se crea un elemento que hcae que la palabra cumbia salga re grande, lo ponemos en la sección de what is cumbia */
 
     .grito{
       font-family: var(--display);font-weight: 700; 
@@ -99,11 +99,11 @@
 
     main { max-width: 48rem; margin: 0 auto; padding: 0 1.5rem 6rem; }
 
-      /* only one page visible at a time when js is on */
+      /* prendemos el js para que solo se vea una pagina a la vez, si esto se rompe todo */
       .js section { display: none; } 
       .js section.active { display: block; } 
 
-    /* type */
+    /* aca creamos los headers que tengan el mismo color */
     
              h1,h2 { 
              font-family: var(--display); 
@@ -111,14 +111,10 @@
              color: var(--accent); 
 }
   
-   	/* esto cuadra los estilos de los tipos de headers, asi puedo hacer que las letras aparezcan más pegadas */
+   	/* esto cuadra los estilos de los tipos de headers, asi puedo hacer que las letras aparezcan más pegadas, independientemente el h1 del h2 */
 
   
-      h1{  
-        margin: 0; 
-       font-size: clamp(3rem, 15vw, 6.5rem); 
-      line-height: 1; 
-       letter-spacing: -2px;}  
+      h1{  margin: 0; font-size: clamp(3rem, 15vw, 6.5rem); line-height: 1;  letter-spacing: -2px;}  
        
        
 
@@ -131,28 +127,22 @@
  	/* detalles para cuadrar el estilo de la primera parte del home */
 
     #home .hero { padding: 5vh 0 3rem; }
-    .lede { font-size: 1.4rem; max-width: 40rem; margin-top: 2.25rem; }   
+    .lede { font-size: 1.4rem; max-width: 50rem; margin-top: 2.25rem; }   
   
   
-   /* esto cuadra las propiedadesc de las imagenes para la pagina de cumbia */
+   /* esto cuadra las propiedadesc de las imagenes para la pagina de cumbia, POR HACER: revisar si se ven bien en diferentes pantallas */
    
     
-                  .portrait{ width: 45vw; min-width: 230px;margin-top: 2.25rem;   display: block;
-  margin-left: auto;
-  margin-right: auto; } 
-                                     .portrait2{ width: 45vw; min-width: 330px; margin-top: 2.25rem;  } 
+                  .portrait{width: 45vw; min-width: 230px;margin-top: 2.25rem;   display: block; margin-left: auto; margin-right: auto; } 
+                  
+                  .portrait2{width: 45vw; min-width: 330px; margin-top: 2.25rem;  } 
 
-                   .gallery{  
-                     display: grid; 
-  grid-template-columns: auto auto ;      gap: 0.5rem;
-      margin: 0rem 0 0rem; margin-top: 2.25rem;
-
-      
-    }
+                   .gallery{display: grid; grid-template-columns: auto auto ; gap: 0.5rem; margin: 0rem 0 0rem; margin-top: 2.25rem; }
     
     .gallery img{
           display: block; 
           width: 100%;
+          
              aspect-ratio: 4/3;  
              object-fit: cover; 
          
@@ -204,7 +194,7 @@
     .after { margin-top: 2rem; font-weight: bold; }
 
   
-                 /* con esto puedo ponerle un color por palabra para aque cuadre con la bandera palestina*/
+                 /* con esto puedo ponerle un color por palabra al título para aque cuadre con la bandera palestina*/
                  
         .w1 { color: #ff4a5e;  } 
         .w2 { color: #ffffff; }  
@@ -212,9 +202,7 @@
 
       
   
-  </style>
-  
- </head>
+  </style></head>
 
 
 
@@ -227,10 +215,9 @@
       <a href="#program" data-tab="program">Program</a>
                   <a href="#artists-and-vendors" data-tab="artists-and-vendors">Artists and Vendors</a>
 
-      </nav>
-    </header>
-
- <main>
+      </nav> </header> 
+    
+    <main>
 
     <!-- aca empieza el  home -->
     
